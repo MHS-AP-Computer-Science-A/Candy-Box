@@ -18,16 +18,8 @@ public class BoxOfCandy {
      */
     public boolean moveCandyToFirstRow(int col) {
         /* to be implemented in part (a) */
-        if(box[0][col] != null) return true;
 
-        for(int row = 1; row < box.length; row++){
-            if(box[row][col] != null){
-                box[0][col] = box[row][col];
-                box[row][col] = null;
-                return true;
-            }
-        }
-        return false;
+        return false; // placeholder
     }
 
     /**
@@ -38,20 +30,12 @@ public class BoxOfCandy {
     public Candy removeNextByFlavor(String flavor) {
         /* to be implemented in part (b) */
     
-        for(int row = box.length - 1; row >= 0; row--){
-            for (int col = 0; col < box[0].length; col++){
-                if(box[row][col] != null && flavor.equals(box[row][col].getFlavor())){
-                    Candy result = box[row][col];
-                    box[row][col] = null;
-                    return result;
-                }
-            }
-        }
-        return null;
+
+        return null; // placejolder
     }
 
 
-
+    // Helper method, do not alter
     public void printBox() {
         for (int r = 0; r < box.length; r++) {
             for (int c = 0; c < box[0].length; c++) {
