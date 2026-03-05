@@ -31,7 +31,7 @@ public class BoxOfCandy {
         /* to be implemented in part (b) */
     
 
-        return null; // placejolder
+        return null; // placeholder
     }
 
 
@@ -49,3 +49,4 @@ public class BoxOfCandy {
     }
 
 }
+
